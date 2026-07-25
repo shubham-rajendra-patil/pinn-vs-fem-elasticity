@@ -1,0 +1,5 @@
+# AI-Assisted Programming project -- Python environment
+# Tested with Python 3.11
+numpy>=1.24
+matplotlib>=3.6
+torch>=2.0
